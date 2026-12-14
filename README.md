@@ -2,7 +2,7 @@
 
 This ThingWorx building block connects to Jira, lists projects and issues, and demonstrates how to create, update, and delete issues. The demo also shows how to map Jira custom fields into a ThingWorx InfoTable and mashup.
 
-[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.JiraIntegration/releases/tag/v1.0.0) ? [User manual](https://github.com/Velotic-Field/PTCSC.JiraIntegration/releases/download/v1.0.0/PTCSC.JiraIntegration_UserManual.docx)
+[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.JiraIntegration/releases/tag/v1.0.0) · [User manual](https://github.com/Velotic-Field/PTCSC.JiraIntegration/releases/download/v1.0.0/PTCSC.JiraIntegration_UserManual.docx)
 
 ## Requirements
 
@@ -17,7 +17,7 @@ The manual documents ThingWorx 9.3.7 and PTC Common Building Blocks and Solution
 
 ## Adapt the custom fields
 
-Use `QueryProjectTasks` to see the issue JSON and identify the IDs Jira assigned to your project?s custom fields. Update `ParseProjectInfo` on `PTCSC.JiraIntegration.Management_TS` and keep `PTCSC.JiraIntegration.TicketInfo_DS` and the mashup bindings in sync. The manual walks through the sample start date, end date, and type fields.
+Use `QueryProjectTasks` to see the issue JSON and identify the IDs Jira assigned to your project's custom fields. Update `ParseProjectInfo` on `PTCSC.JiraIntegration.Management_TS` and keep `PTCSC.JiraIntegration.TicketInfo_DS` and the mashup bindings in sync. The manual walks through the sample start date, end date, and type fields.
 
 <!-- VELOTIC-LEGAL-START (INTERIM) -->
 ### Disclaimer
